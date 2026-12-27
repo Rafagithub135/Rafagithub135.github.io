@@ -45,6 +45,11 @@ calculateAge(new Date());
         image.src = images[random];
     }, 4000);
 
+    const key = "page_visits";
+    const visits = Number(localStorage.getItem(key) || 0) + 1;
+    localStorage.setItem(key, visits);
+    document.getElementById("count").textContent = visits;
+
     //     Function to encode a message
     // let write = document.getElementById('write');
     // write.addEventListener('click', encodeInput);

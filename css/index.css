@@ -253,6 +253,12 @@ img {
     transition: .4s;
 }
 
+#counter {
+    color: var(--clr-sand);
+    font-weight: bold;
+    visibility: hidden;
+}
+
 .counter {
     height: 15px;
 }
